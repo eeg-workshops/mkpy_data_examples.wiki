@@ -6,7 +6,7 @@ The current release branch is "main". The solid next steps and work in progress 
 
 The single-source semantic version string Major.Minor.Patch for the project is in _version.txt and manually updated prior to the tagged github release. So when the main branch _version.txt is M.N.P, the dev branch _version.txt should increment the patch M.N.P+1  (usually, or minor rarely or major very rarely).
 
-There are two zenodo archives tracking this project. One archive tracks this github repo which has the source code and docs and auto-updates on each github release. The second archive has the sample data files which are too large for the github repo. These data files are generated programmatically on the local server via the Makefiles and manually uploaded to the zenodo archive following a github release.
+There are two zenodo archives for this project. One archive tracks this github repo which has the source code and docs and auto-updates on each github release. The second archive has the sample data files which are too large for the github repo. These data files are generated programmatically on the local server via the Makefiles and manually uploaded to the zenodo archive following a github release.
 
 Development and release instructions: 
 

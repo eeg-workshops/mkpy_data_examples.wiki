@@ -4,7 +4,7 @@ This project contains jupyter notebook docs and many large (10s of MBs) sample d
 
 The current release branch is "main". The solid next steps and work in progress that runs ahead of main between releases is on branch "dev". New work for source and docs is done on a local working branch not named dev or main. When ready, the local working branch is pushed to github and pulled into **dev** for testing and review. When everything checks out, dev is pulled into main and (immediately) a new tagged vMajor.Minor.Patch version is released. The tagged release triggers TravisCI to deploy the docs to gh-pages, the corresponding data files for the release are manually uploaded to Zenodo as a new version.
 
-The semantic version string Major.Minor.Patch for the project is in _version.txt and updated prior to the tagged github release. So when the main branch _version.txt is M.N.P, the dev branch _version.txt should increment the patch M.N.P+1  (usually, or minor rarely or major very rarely).
+The single-source semantic version string Major.Minor.Patch for the project is in _version.txt and manually updated prior to the tagged github release. So when the main branch _version.txt is M.N.P, the dev branch _version.txt should increment the patch M.N.P+1  (usually, or minor rarely or major very rarely).
 
 There are two zenodo archives tracking this project. One archive tracks this github repo which has the source code and docs and auto-updates on each github release. The second archive has the sample data files which are too large for the github repo. These data files are generated programmatically on the local server via the Makefiles and manually uploaded to the zenodo archive following a github release.
 

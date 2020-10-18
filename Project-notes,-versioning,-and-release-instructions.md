@@ -27,7 +27,7 @@ On github/eeg-workshops/mkpy_data_examples
 * pull the working branch to dev and confirm TravisCI passes.
 * pull dev into main
 * confirm TravisCI automatically updated githubio with the new docs.
-* when everything on main and the docs on githubio are **perfect** do a github release tagged vMajor.Minor.Patch to match the Major.Minor.Patch string in _version.txt. The release will auto update the tracking archive on zenodo https://doi.org/10.5281/zenodo.3960350
+* when everything on main and the docs on githubio and the local sample data files are **perfect** do a github release tagged vMajor.Minor.Patch to match the Major.Minor.Patch string in _version.txt. The release will auto update the tracking archive on zenodo https://doi.org/10.5281/zenodo.3960350
 
 On Zenodo data file archive mkpy_data_examples https://doi.org/10.5281/zenodo.3960356
 
